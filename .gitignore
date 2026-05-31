@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 参考素材（著作権素材・作業用ファイル）
+/material
+/test_material
